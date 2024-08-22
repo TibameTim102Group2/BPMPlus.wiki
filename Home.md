@@ -1,1 +1,1 @@
-<h1> BPMPlus 首頁 <h2>
+<h1 style="text-align: center"> BPMPlus 首頁 <h2>
