@@ -1,36 +1,25 @@
 # 專案資訊
 
+
 ## 專案名稱 : BPM Plus
+
+
 <details>
+    <summary> ### ##程式碼管理規範 : BPM Plus</summary>
 </details>
 
-## 程式碼管理及規範
 <details>
+    <summary> ##程式碼風格規範</summary>
 </details>
 
-## 程式碼風格規範
+
 <details>
+    <summary> ##使用技術及軟體開發架構(程式語言、框架、套件)</summary>
+    
 </details>
 
-## 使用技術及軟體開發架構(程式語言、框架、套件)
-<details>
-### MVC
 
-### Code first
-<details>
 
-增加 migration script
-
-```bash
-Add-Migration "Base Schema" -context ApplicationDbContext
-```
-
-建立資料表
-
-```bash
-Update-Database -context ApplicationDbContext
-```
-</details>
 
 ### orm
 
