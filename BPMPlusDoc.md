@@ -1,13 +1,16 @@
 # 專案資訊
 
 ## 專案名稱 : BPM Plus
-
+<details open>
+</details>
 ## 程式碼管理及規範
-
+<details open>
+</details>
 ## 程式碼風格規範
-
+<details open>
+</details>
 ## 使用技術及軟體開發架構(程式語言、框架、套件)
-
+<details open>
 ### MVC
 
 ### Code first
@@ -33,6 +36,8 @@ Update-Database -context ApplicationDbContext
 ```bash
 Scaffold-DbContext "Data Source=(localdb)\ProjectModels;Initial Catalog=Northwind;Integrated Security=true;TrustServerCertificate=true;" Microsoft.EntityFrameworkCore.SqlServer -OutputDir Models -t Categories,Products -NoOnConfiguring
 ```
+</details>
+
 
 ## Github 連結
 
