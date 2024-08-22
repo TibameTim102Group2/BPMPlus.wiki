@@ -4,8 +4,6 @@
 
 ## 程式碼管理及規範
 
-[Github organization](https://www.notion.so/Github-organization-ae7aa8a8f337457cbd41a5fd5d980c8d?pvs=21)
-
 ## 程式碼風格規範
 
 ## 使用技術及軟體開發架構(程式語言、框架、套件)
@@ -13,7 +11,7 @@
 ### MVC
 
 ### Code first
-<details open>
+<details open text = "code first">
 
 增加 migration script
 
