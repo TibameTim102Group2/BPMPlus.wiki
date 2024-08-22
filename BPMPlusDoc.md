@@ -3,12 +3,15 @@
 ## 專案名稱 : BPM Plus
 <details open>
 </details>
+
 ## 程式碼管理及規範
 <details open>
 </details>
+
 ## 程式碼風格規範
 <details open>
 </details>
+
 ## 使用技術及軟體開發架構(程式語言、框架、套件)
 <details open>
 ### MVC
