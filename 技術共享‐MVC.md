@@ -153,6 +153,17 @@ Update-Database  -context ApplicationDbContext
 
 <br>
 <br>
+
+讓非key 的欄位也能變成 unique
+去 DB Context 那邊加一行
+<img width="470" alt="image" src="https://github.com/user-attachments/assets/f523ef41-04a9-4f2d-bd91-551aada11a30">
+
+```
+b.ToTable("Users").HasAlternateKey(b => b.EmployeeId); 
+```
+
+<br>
+<br>
 讓 Visual Studio 自動生成兩個表的 Mapping table
 
 ```
