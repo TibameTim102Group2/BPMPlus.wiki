@@ -11,4 +11,5 @@
 
 ## 2. Sprint1 工作分配
 >討論結果 : 
+>> daily meeting 星期二四六開會
  
