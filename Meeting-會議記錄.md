@@ -38,4 +38,6 @@
 工單可以對到一個專案 or 零個專案 <br>
 修改工單送出修改 : 送給下一關主管審核 <br>
 bi-daily meeting 改 3、5 <br>
+下次會議時間 : 
 待辦清單 : controller 撲克 <br>
+如果沒有特別的事 : 可以留下來 coding
