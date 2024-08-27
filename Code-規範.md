@@ -13,4 +13,4 @@
 <br>
 
 ## 1. 基本規範 
-Shared/_Layout.cshtml 由統一窗口修改，不由個人修改
+1. Shared/_Layout.cshtml 由統一窗口修改，不由個人修改
