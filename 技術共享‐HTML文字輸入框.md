@@ -2,7 +2,7 @@
 
 https://github.com/summernote/summernote/
 
-### 1. head加入css/js
+### 1. head加入JS/CSS
 ```
 <!-- include libraries(jQuery, bootstrap) -->
 <script type="text/javascript" src="//code.jquery.com/jquery-3.6.0.min.js"></script>
