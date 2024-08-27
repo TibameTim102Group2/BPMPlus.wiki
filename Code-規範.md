@@ -14,3 +14,4 @@
 
 ## 1. 基本規範 
 1. Shared/_Layout.cshtml 由統一窗口修改，不由個人修改
+2. controller.cs 檔案裡面，統一只留 Index 一個 controller，其他(Details、Delete)等等，要拿掉
