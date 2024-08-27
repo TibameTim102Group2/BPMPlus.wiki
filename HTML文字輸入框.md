@@ -14,7 +14,7 @@ https://github.com/summernote/summernote/
 
 ### 2. body內加入div
 `<div id="summernote">Hello Summernote</div>`
-文字會顯示在編輯框內, 應該可以預設空白
+<br>文字會顯示在編輯框內, 應該可以預設空白
 
 ### 3. 加入scrpit, 並取得輸入框內的HTML
 `<script>`
