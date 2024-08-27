@@ -29,3 +29,5 @@ $(document).ready(function() {
 var html = $('#summernote').summernote('code');
 </script>
 ```
+### 4.要確認相對應的cdn是否都有引用到
+<br>在公版AdminLTE模板內引用是正常的
