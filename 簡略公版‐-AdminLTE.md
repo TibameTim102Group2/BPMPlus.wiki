@@ -136,7 +136,7 @@
                             </a>
                             <ul class="nav nav-treeview">
                                 <li class="nav-item">
-                                    <a asp-controller="FormManagement" asp-action="Index" method="GET" class="nav-link">
+                                    <a href="pages/UI/icons.html" class="nav-link">
                                         <i class="far fa-circle nav-icon"></i>
                                         <p>代辦清單</p>
                                     </a>
