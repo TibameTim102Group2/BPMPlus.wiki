@@ -12,5 +12,4 @@
 
 <br>
 
-
- 
+## 2. 規範 Shared/_Layout.cshtml 由統一窗口修改，不由個人修改
