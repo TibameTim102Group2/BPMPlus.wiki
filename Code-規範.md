@@ -4,6 +4,6 @@
 
 
 ## 1. 分支名稱
-name_funcion
-ex: Rupert_insert_form
+格式 : name_funcion <br>
+範例 : Rupert_insert_form
  
