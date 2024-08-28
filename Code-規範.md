@@ -17,6 +17,7 @@
 2. controller.cs 檔案裡面，統一只留 Index 一個 controller，其他(Details、Delete)等等，要拿掉<br>
 
 <div align='center'> <h1> ➢ JTML </h1></div>
+
 ## 1. font-awesome
 1. font-awesome icon 可以加在 按鈕左邊<br>
 2. font-awesome 引用自wwwroot\font-awesome<br>
