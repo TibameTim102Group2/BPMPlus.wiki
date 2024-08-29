@@ -47,3 +47,8 @@ bi-daily meeting 改 3、5 <br>
 待辦事項:<br>
 1.表格對照未完成(審核結果、功能、流程、流程範本)<br>
 2.Mock Data研究<br>
+
+
+
+<div align='center'> <h1> ➢ 2024-08-29 17:10:00 </h1></div>
+一個功能 = 一個審核關卡
