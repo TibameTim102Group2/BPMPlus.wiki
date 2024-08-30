@@ -47,6 +47,17 @@ update-database -migration:0
 <br>
 <br>
 
+<br>
+如果想要指定 Migration 的路徑，
+
+```
+//加上 -OutputDir [路徑]
+Add-Migration "Your migration name" -OutputDir Data\Migrations -context ApplicationDbContext
+```
+
+<br>
+<br>
+
 接下來可以新增 User 欄位
 
 要去修改ApplicationDbContext
