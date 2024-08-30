@@ -248,3 +248,72 @@ namespace BPMPlus.Data.Migrations
 <br>
 <br>
 
+```
+public class BloggingContext : DbContext
+{
+    public DbSet<Blog> Blogs { get; set; }
+    public DbSet<Post> Posts { get; set; }
+
+    public BloggingContext(DbContextOptions<BloggingContext> options)
+        : base(options)
+    {
+    }
+
+    protected override void OnConfiguring(DbContextOptionsBuilder options)
+    {
+    }
+
+    public class Blog
+    {
+        [Key]
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
+        public int BlogId { get; set; }
+
+        public string Url { get; set; }
+
+        public List<Post> Posts { get; } = new();
+    }
+
+    public class Post
+    {
+        [Key]
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
+        public int PostId { get; set; }
+
+        public string Title { get; set; }
+        public string Content { get; set; }
+
+        public int BlogId { get; set; }
+        public Blog Blog { get; set; }
+    }
+
+    async Task DoSomething()
+    {
+        var context = new BloggingContext(default);
+        var blogs = new Blog
+        {
+            Url = "http://blogs.msdn.com/adonet",
+            Posts =
+            {
+                new Post()
+                {
+                    Title = "Hello World",
+                    Content = "I wrote an app using EF Core!",
+                    Blog = new Blog()
+                },
+                new Post()
+                {
+                    Title = "Goodbye World",
+                    Content = "I wrote an"
+                }
+            }
+        };
+
+        Console.WriteLine("Adding blog");
+        context.Blogs.Add(blogs);
+        context.SaveChanges();
+
+        Console.WriteLine("Saving changes");
+    }
+}
+```
