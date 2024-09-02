@@ -58,3 +58,8 @@ bi-daily meeting 改 3、5 <br>
 <div align='center'> <h1> ➢ 2024-08-30 19:10:00 </h1></div>
 bi-daily meeting 改1、 3、5 <br>
 sprint 2 到 9/7
+
+
+<div align='center'> <h1> ➢ 2024-09-02 17:10:00 </h1></div>
+分配talbe
+<br>
