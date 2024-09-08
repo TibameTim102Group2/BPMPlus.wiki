@@ -67,7 +67,7 @@ sprint 2 到 9/7
 <div align='center'> <h1> ➢ 2024-09-08 16:10:00 </h1></div>
 進度
 1. Bob : 維護 DB 時區一致性，目前查詢工單Filter 時區並非UTC + 8<br>Sprint 2 功能已完成<br><br>
-2. Jamie : 工單細節流程節點完成，<br>Sprint 2 尚缺上傳檔案、修改工單 request 異常 <br><br>
+2. Jamie : 工單細節流程節點完成，<br>Sprint 2 尚缺上傳檔案、下載檔案、修改工單 request 異常 <br><br>
 3. Ian : 審核功能<br>sprint 2 尚缺流程節點，自動產生工單紀錄編號<br><br>
 4. Risa : 實作修改密碼、忘記密碼 <br>sprint 2 忘記密碼驗證連結尚缺加密 query string 、密碼仍是以明碼存在於 DB Password 欄位 <br><br>
 5. Rupert : 實作新增工單流程 <br> sprint 2 尚缺上傳檔案功能
