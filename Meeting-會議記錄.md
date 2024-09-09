@@ -80,3 +80,4 @@ sprint 2 到 9/7
 9/11: sprint 1 功能串接測試項目制定，sprint 2 開始 <br>
 9/12: sprint 1 功能串接測試項目制定，sprint 2 繼續 <br>
 9/13: sprint 1 功能串接測試，sprint 2 繼續 <br>
+Sprint 2 以後台功能為主軸開發
