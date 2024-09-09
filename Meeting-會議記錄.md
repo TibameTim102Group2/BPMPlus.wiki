@@ -71,3 +71,7 @@ sprint 2 到 9/7
 3. Ian : 審核功能<br>sprint 2 尚缺流程節點，自動產生工單紀錄編號<br><br>
 4. Risa : 實作修改密碼、忘記密碼 <br>sprint 2 忘記密碼驗證連結尚缺加密 query string 、密碼仍是以明碼存在於 DB Password 欄位 <br><br>
 5. Rupert : 實作新增工單流程 <br> sprint 2 尚缺上傳檔案功能
+
+
+<div align='center'> <h1> ➢ 2024-09-09 15:07:00 </h1></div>
+進度<br><br>
