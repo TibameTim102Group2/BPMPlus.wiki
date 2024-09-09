@@ -74,4 +74,7 @@ sprint 2 到 9/7
 
 
 <div align='center'> <h1> ➢ 2024-09-09 15:07:00 </h1></div>
-進度<br><br>
+時程安排<br><br>
+9/9: 繼續實作 sprint 1 功能
+9/10: 討論 sprint 2 功能切分，制定時程、建立 tiket，繼續實作 sprint 1 功能
+9/11: sprint 1 功能串接測試，sprint 2 開始
