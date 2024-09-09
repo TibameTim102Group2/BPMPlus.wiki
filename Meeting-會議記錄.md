@@ -75,9 +75,9 @@ sprint 2 到 9/7
 
 <div align='center'> <h1> ➢ 2024-09-09 15:07:00 </h1></div>
 時程安排<br><br>
-9/9: 繼續實作 sprint 1 功能 <br>
-9/10: 討論 sprint 2 功能切分，制定時程、建立 tiket，繼續實作 sprint 1 功能 <br>
-9/11: sprint 1 功能串接測試項目制定，sprint 2 開始 <br>
-9/12: sprint 1 功能串接測試項目制定，sprint 2 繼續 <br>
-9/13: sprint 1 功能串接測試，sprint 2 繼續 <br>
-Sprint 2 以後台功能為主軸開發
+9/9: 繼續實作 sprint 2 功能 <br>
+9/10: 討論 sprint 3 功能切分，制定時程、建立 tiket，繼續實作 sprint 2 功能 <br>
+9/11: sprint 2 功能串接測試項目制定，sprint 3 開始 <br>
+9/12: sprint 2 功能串接測試項目制定，sprint 3 繼續 <br>
+9/13: sprint 2 功能串接測試，sprint 3 繼續 <br>
+Sprint 3 以後台功能為主軸開發
