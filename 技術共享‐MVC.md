@@ -317,3 +317,7 @@ public class BloggingContext : DbContext
     }
 }
 ```
+
+<div align='center'> <h1> ➢ Migration 新增並使用 appsettings.json 範例 Chatgpt 教學 </h1></div>
+
+[點我](https://chatgpt.com/share/dd00b3ae-9641-4d63-9fe1-9d48244f6b70)
