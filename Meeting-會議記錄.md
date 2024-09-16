@@ -81,3 +81,7 @@ sprint 2 到 9/7
 9/12: sprint 2 功能串接測試項目制定，sprint 3 繼續 <br>
 9/13: sprint 2 功能串接測試，sprint 3 繼續 <br>
 Sprint 3 以後台功能為主軸開發
+
+<div align='center'> <h1> ➢ 2024-09-16 13:45:00 </h1></div>
+時程安排<br><br>
+Jamie : 新建專案 95%、查刪專案 60%
