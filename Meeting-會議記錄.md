@@ -101,13 +101,13 @@ Risa : 持續修改前端驗證，後端修改完成，忘記密碼功能待測
 
 
 
-<div align='center'> <h1> ➢ 2024-09-21 14:42:00 </h1></div>
+<div align='center'> <h1> ➢ 2024-09-23 19:42:00 </h1></div>
 時程安排<br><br>
-Jamie : 
-Ian : 
-Rupert 
-Bob :
-Risa :
+Jamie : 完成上傳圖片取代頭貼，投影片初版
+Ian : 完成版面調整，審核供單前端調整
+Rupert : 繼續 sprint 4 專案細節修改
+Bob : 完成會議室查詢、目前會議室，繼續實作會議室修改
+Risa : 會議室新增持續進行
 
 
 
