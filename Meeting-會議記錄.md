@@ -103,6 +103,16 @@ Risa : 持續修改前端驗證，後端修改完成，忘記密碼功能待測
 
 <div align='center'> <h1> ➢ 2024-09-21 14:42:00 </h1></div>
 時程安排<br><br>
+Jamie : 
+Ian : 
+Rupert 
+Bob :
+Risa :
+
+
+
+<div align='center'> <h1> ➢ 2024-09-23 14:42:00 </h1></div>
+時程安排<br><br>
 Jamie : 查詢專案 100% <br>
 Ian : logo、session 問題解決 、 email 連結退回改轉導查詢<br>
 Rupert : 專案細節、修改專案 30% <br>
