@@ -108,13 +108,3 @@ Ian : 完成版面調整，審核供單前端調整
 Rupert : 繼續 sprint 4 專案細節修改
 Bob : 完成會議室查詢、目前會議室，繼續實作會議室修改
 Risa : 會議室新增持續進行
-
-
-
-<div align='center'> <h1> ➢ 2024-09-23 14:42:00 </h1></div>
-時程安排<br><br>
-Jamie : 查詢專案 100% <br>
-Ian : logo、session 問題解決 、 email 連結退回改轉導查詢<br>
-Rupert : 專案細節、修改專案 30% <br>
-Bob : 80% 目前會議室 <br>
-Risa : 會議新增 35%<br>
