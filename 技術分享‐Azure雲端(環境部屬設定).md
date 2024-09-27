@@ -9,7 +9,7 @@ https://ithelp.ithome.com.tw/articles/10304325
 <li>2.並且點選{進階系統設定}</li>
 <li>3.點選環境變數>(按)新增</li>
 <img src="https://github.com/user-attachments/assets/447f972e-b922-4afd-a675-0891c7212e9d">
-<li>4.把網路環境的txt 貼上去</li>
+<li>4.把網路環境的(line群組的記事本) 貼上去</li>
 <li>5.確認appsettings.json 連接資料庫應該只有 "DefaultConnection": ""</li>
 <img src="https://github.com/user-attachments/assets/3e18869b-a2fc-41ba-85b3-3ded210b3c56">
 <li>完成以上步驟就是確定當你啟動時，所連接的資料庫就是雲端資料庫</li>
