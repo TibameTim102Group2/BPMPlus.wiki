@@ -110,3 +110,14 @@ Bob : 完成會議室查詢、目前會議室，繼續實作 sprint 4會議室�
 Risa : sprint 4 會議室新增持續進行
 
 畫餅 新增公告
+
+
+<div align='center'> <h1> ➢ 2024-09-28 19:42:00 </h1></div>
+時程安排<br><br>
+Jamie : 投影片，整理初版，預計加上目標客群<br>
+Ian : 完成版面調整，審核工單前端調整 <br>
+Rupert : 繼續 sprint 4 專案細節修改 <br>
+Bob : 完成會議室查詢、目前會議室，繼續實作 sprint 4會議室修改 <br>
+Risa : sprint 4 會議室新增持續進行
+
+畫餅 新增公告
